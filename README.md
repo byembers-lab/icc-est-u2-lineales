@@ -19,9 +19,16 @@ src/
     │   ├── StackDemo3.java
     │   └── StacksDemos.java
     └── exercises/
-        └── StacksEjercicios.java
+        ├── StacksEjercicios.java
+        ├── StackEjercicio01.java
+        ├── StackEjercicio02.java
+        ├── StackEjercicio03.java
+        ├── StackEjercicio04.java
+        ├── StackEjercicio05.java
+        ├── StackEjercicio06.java
+        └── StackEjercicio07.java
 ```
 
 ## Ejecución
 
-Compilar y ejecutar desde `src/App.java`.`
+Compilar y ejecutar desde `src/App.java`.
