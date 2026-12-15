@@ -1,8 +1,9 @@
 import stacks.StacksEjemplos;
+import stacks.demos.StacksDemos;
 
 public class App {
     public static void main(String[] args) throws Exception {
-        //System.out.println("Hello, World!");
-        StacksEjemplos stackEjemplos = new StacksEjemplos();
+        new StacksEjemplos();
+        new StacksDemos();
     }
 }
